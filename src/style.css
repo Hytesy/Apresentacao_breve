@@ -1,0 +1,85 @@
+ body {
+     font-family: 'Inter', sans-serif;
+     background-color: #120E1C;
+     /* Fundo escuro profundo */
+ }
+
+ /* Cor de fundo dos cards/seções */
+ .card-bg {
+     background-color: #1F1A30;
+ }
+
+ /* Cor de destaque principal (Roxo/Índigo) */
+ .highlight-text {
+     color: #818CF8;
+     /* indigo-400 */
+ }
+
+ .highlight-bg {
+     background-color: #6366F1;
+     /* indigo-500 */
+ }
+
+ .highlight-bg-hover:hover {
+     background-color: #4F46E5;
+     /* indigo-600 */
+ }
+
+ /* Título do Tópico Clicável */
+ .topic-title {
+     cursor: pointer;
+     transition: background-color 0.3s ease;
+     position: relative;
+     border-bottom: 2px solid transparent;
+ }
+
+ .topic-title:hover {
+     background-color: #2a2444;
+     /* Um pouco mais claro que o card-bg */
+ }
+
+ /* Estilo do título quando o conteúdo está ativo/aberto */
+ .topic-title.active {
+     border-bottom-color: #818CF8;
+     /* Destaque no título ativo */
+ }
+
+ /* Indicador de abrir/fechar (+) */
+ .topic-toggle-icon {
+     transition: transform 0.3s ease-out;
+     font-size: 1.5rem;
+     line-height: 1;
+ }
+
+ .topic-title.active .topic-toggle-icon {
+     transform: rotate(45deg);
+ }
+
+ /* Conteúdo Colapsável */
+ .collapsible-content {
+     max-height: 0;
+     overflow: hidden;
+     transition: max-height 0.5s ease-out;
+ }
+
+ /* Botões de navegação interna */
+ .nav-button {
+     background-color: #4F46E5;
+     /* indigo-600 */
+     color: white;
+     padding: 0.5rem 1rem;
+     border-radius: 0.5rem;
+     transition: background-color 0.3s;
+ }
+
+ .nav-button:hover {
+     background-color: #6366F1;
+     /* indigo-500 */
+ }
+
+ .nav-button:disabled {
+     background-color: #373069;
+     /* Cor desabilitada */
+     opacity: 0.5;
+     cursor: not-allowed;
+ }
